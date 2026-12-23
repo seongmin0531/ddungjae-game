@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="robots" content="noindex">
-<title>뚱재 키우기</title>
+<title>이재용 키우기</title>
 <style>
 *{box-sizing:border-box;margin:0}
 :root{--line:#6fb3c4;--panel:#22313fee;--head:#35505fee;--text:#e9eef0;--dim:#a9bac2;--red:#ff6b5e;--gold:#f3c64a}
@@ -80,17 +80,17 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 </head>
 <body>
 <main id="app" class="full">
-  <div id="room"><canvas id="cv" aria-label="3D 뚱재. 누르면 배 찌르기, 끌면 돌려보기"></canvas><div id="crt"></div>
-    <section id="hud"><div class="box"><div class="logo">뚱재 키우기</div></div><div class="box"><div id="lv"></div><div id="xp"><i></i></div><ul id="stats"></ul></div></section>
+  <div id="room"><canvas id="cv" aria-label="3D 재용이. 누르면 배 찌르기, 끌면 돌려보기"></canvas><div id="crt"></div>
+    <section id="hud"><div class="box"><div class="logo">이재용 키우기</div></div><div class="box"><div id="lv"></div><div id="xp"><i></i></div><ul id="stats"></ul></div></section>
     <div id="bubble" aria-live="polite" hidden></div><div id="miniHud" hidden></div></div>
   <nav id="side"></nav><div id="tray" class="box" hidden></div><nav id="dock"></nav><button id="toast" hidden></button>
   <section id="panel" class="box" hidden><header><span id="pT"></span><span id="pM" class="gold"></span><button id="pX">닫기</button></header><div id="tabs"></div><div id="pB"></div></section>
   <section id="job" hidden><div id="jobUI" class="box"><div id="jobT"></div><div id="jobM" aria-live="polite"></div><div id="bar"><i id="zone"></i><i id="mark"></i></div><button class="go" id="jobB">지금!</button></div><div id="slip" class="box" hidden></div></section>
   <section id="fight" hidden><div class="hp" id="me"><span id="mN"></span><div><i id="mH"></i></div></div><div class="hp" id="foe"><span id="bN"></span><div><i id="bH"></i></div></div><div id="fMsg" aria-live="polite"></div><div id="fWarn" hidden>!</div>
     <div id="fBtns"><button id="fAt">때리기</button><button id="fGd">배로 튕기기</button><button id="fSp"></button><button id="fSn"></button></div><div id="fEnd" class="box" hidden></div></section>
-  <section class="over" id="title"><h1 class="logo">뚱재 키우기</h1><div class="row"><button class="go" id="cont" hidden></button><button class="go" id="start"></button></div></section>
+  <section class="over" id="title"><h1 class="logo">이재용 키우기</h1><div class="row"><button class="go" id="cont" hidden></button><button class="go" id="start"></button></div></section>
   <section class="over" id="intro" hidden><div id="scream"></div></section>
-  <div id="load">뚱재 빚는 중...</div>
+  <div id="load">재용이 빚는 중...</div>
 </main>
 <script>
 /* ===== engine.js ===== */
@@ -224,12 +224,12 @@ events:[
  ['친구가 "한 입만" 시전. 반이 사라짐. 우정도 사라짐.',s=>{s.full-=12;s.mood-=8}],
  ['식당 이모가 "아이고 잘 먹네" 하고 공깃밥 서비스 줌.',s=>{s.full+=22;s.mood+=12}],
  ['엘리베이터 삐- 소리 남. 혼자 탔음.',s=>s.mood-=12],
- ['지나가던 강아지가 뚱재한테 안김. 쿠션인 줄 앎.',s=>s.mood+=18],
- ['배달비 4천 원 실화냐. 뚱재 무릎 꿇음.',s=>{s.money-=12;s.mood-=6}],
- ['무한리필집 사장님이 뚱재 보고 셔터 내림.',s=>s.mood-=9],
+ ['지나가던 강아지가 재용이한테 안김. 쿠션인 줄 앎.',s=>s.mood+=18],
+ ['배달비 4천 원 실화냐. 재용이 무릎 꿇음.',s=>{s.money-=12;s.mood-=6}],
+ ['무한리필집 사장님이 재용이 보고 셔터 내림.',s=>s.mood-=9],
  ['단추가 발사됨. 형광등 하나 격추함.',s=>s.mood-=7],
  ['치킨집에서 명절 선물 세트 보냄. 매출 기여 감사하대.',s=>{s.full+=15;s.mood+=15}],
- ['국밥집에 뚱재 이름 딴 메뉴 생김. 그릇이 세숫대야임.',s=>{s.mood+=20;s.full+=10}]],
+ ['국밥집에 재용이 이름 딴 메뉴 생김. 그릇이 세숫대야임.',s=>{s.mood+=20;s.full+=10}]],
 why:['왜 아무것도 안 했는데 나한테만 지랄들이냐','숨만 쉬었는데 왜 나만 까임? 숨도 크게 쉬었다고 까임','나 방금 들어왔는데 왜 이미 욕먹고 있음?','아니 니들끼리 싸우다가 왜 결론이 나냐고','내가 뭘 했는데 ㅅㅂ 앉아 있었잖아 앉아 있었다고','지구 온난화도 내 탓이라더라. 내가 방귀 뀌어서래','가만히 있으면 가만히 있는다고 지랄 말하면 말한다고 지랄','다른 애가 늦으면 차가 막힌 거고 내가 늦으면 먹다 온 거래','길 가다 비둘기도 나한테만 시비 검. 심지어 내 빵 먹음','단체사진에서 나만 잘림. 근데 반만 잘림. 다 안 잘림.']};
 
 
@@ -288,46 +288,46 @@ const DIARY=[null,
  '다큐멘터리 PD가 찾아옴. 제목 「그래도 먹는다」.\n시청률 0.3%. 그중 0.2%가 우리 집 TV였음.',
  '드디어 알바 앱에서 연락 옴. "회원님은 모든 알바를 하셨습니다."\n업적 달성 보상으로 음료 쿠폰 줌. 유효기간 어제까지였음.'];
 
-/* 디엠방. 숫자는 사람 번호, J는 뚱재 */
+/* 디엠방. 숫자는 사람 번호, J는 재용이 */
 const PALS=[['태식','#7a4bd0'],['민두','#d0564b'],['곽철','#2f8f6b'],['상구','#b98a1c']];
 const DMS=[
- ['0너 왤케 꼬였냐','1니가 먼저 시비 걸었잖아','0@뚱재 꼬였다고 꽈배기 아니다. 손 내려라'],
- ['1야 어제는 내가 사과할게','0ㅇㅇ 나도 사과한다','1@뚱재 그 사과 아니니까 침 흘리지 마라'],
- ['2나 차 바꿀까 고민 중','3뭐로','2SUV','2@뚱재 차는 먹는 거 아니다 뚱재야','3마시는 차도 티백까지 씹던데'],
- ['0오늘 배 타고 섬 간다','2파도 세대 조심해라','0@뚱재 먹는 배 아니다. 깎지 마라'],
- ['3나 요즘 눈이 침침함','1안과 가라','3@뚱재 안과 옆에 떡집 있다고 따라오지 마'],
- ['1주식 물렸다','0얼마나','1반토막','1@뚱재 토막 났다고 고등어 아니다'],
- ['2회사에서 잘렸다','3헐','2@뚱재 김밥처럼 잘린 거 아니다. 꼬다리 달라고 하지 마'],
- ['0새로 산 컴퓨터 램 32기가임','1오 빠르겠네','0@뚱재 램 양고기 아니다. 쯔란 집어넣어'],
- ['3여친이랑 깨졌다','2힘내라','3@뚱재 깨졌다고 참깨 아니고 계란도 아니다','1방금 프라이팬 꺼내는 소리 들림'],
- ['1축구 보냐? 지금 골 들어감','0와 미쳤다','1@뚱재 사골 아니다'],
- ['2나 내일 면접임','0떨지 마라','2@뚱재 면 접는 거 아니다. 젓가락 놔라'],
- ['0다들 발 넓네','3인맥이 힘이지','0@뚱재 족발 얘기 아니다'],
- ['3지금 도로 완전 빙판임','1조심히 와','3@뚱재 빙수 아니다. 연유 뿌리지 마'],
- ['1우리 형 결혼함','2축하한다','1@뚱재 뷔페 있다. 근데 넌 식권 1장이다','2하객이 200명인데 뚱재 오면 음식은 300명분 시켜야 됨'],
- ['0야 너 말에 뼈가 있다?','1있지 그럼','0@뚱재 뼈해장국 아니다. 밥 말지 마'],
- ['2집값 거품이래','3빠지겠지','2@뚱재 카푸치노 아니다. 입술 닦아'],
- ['3걔 완전 밥맛이지 않냐','0ㄹㅇ 밥맛','3@뚱재 칭찬 아니야. 걔 번호 묻지 마'],
- ['1이번 시험 죽 쒔다','2나도','1@뚱재 그릇 들고 오지 마라. 진짜 죽 아니다'],
- ['0너네 사이 진짜 끈적하다','3뭐래','0@뚱재 엿 아니다'],
- ['2파리 여행 가고 싶다','1에펠탑 ㄷㄷ','2@뚱재 니 머리 위에 있는 파리 말고','3걔네는 이미 거기 살잖아'],
- ['3나 요새 살 빠졌지?','0ㅇㅇ 홀쭉해짐','3@뚱재 내 살 니가 가져갔냐','1분실물 센터 = 뚱재 배'],
- ['1게임 서버 터졌네','2또?','1@뚱재 니가 앉았냐?'],
- ['0지진 났다는데 느꼈냐','3우리 집은 안 흔들림','0@뚱재 앉을 땐 앉는다고 말 좀 해라'],
- ['2오늘 일식 있대 하늘 봐','1오 초밥?','2아니 해 가리는 거','2@뚱재 해 앞에서 비켜라. 너 때문에 어둡다'],
- ['3단체티 맞추자 사이즈 불러','0L','1M','2L','3@뚱재 너는 텐트로 주문한다','0방수 되는 걸로'],
- ['1우리 엘베 정원 15명이래','0넉넉하네','1@뚱재 + 1명'],
- ['0나 소식한다 요즘','1건강 챙기네','0@뚱재 소식이라고 좋은 소식 아니다. 적게 먹는 거다','2걔 사전에 없는 단어임'],
- ['2우리 동네 싱크홀 생겼다','3헐 왜','2@뚱재 어제 줄넘기했냐?'],
- ['3마피아 게임 하자','1콜','3범인은 냉장고 근처에 있었습니다','0뚱재네','1뚱재네','2뚱재네','3@뚱재 아직 시작도 안 했는데 너 죽었다'],
- ['1누가 내 생일 케이크 먹었냐','0나 아님','2나 아님','1@뚱재 입가에 초 붙어 있다'],
- ['0여기 분위기 왜 이렇게 싸하냐','3몰라 갑자기','0@뚱재 니가 뭐 잘못했지','3일단 사과해라','1과일 말고'],
- ['2야 조용히 좀 해봐','3아무도 말 안 했는데','2@뚱재 너 숨소리']];
-/* 뚱재 답장: [말, 친구 반응, 자존감 변화, 돈] */
+ ['0너 왤케 꼬였냐','1니가 먼저 시비 걸었잖아','0@이재용 꼬였다고 꽈배기 아니다. 손 내려라'],
+ ['1야 어제는 내가 사과할게','0ㅇㅇ 나도 사과한다','1@이재용 그 사과 아니니까 침 흘리지 마라'],
+ ['2나 차 바꿀까 고민 중','3뭐로','2SUV','2@이재용 차는 먹는 거 아니다 재용아','3마시는 차도 티백까지 씹던데'],
+ ['0오늘 배 타고 섬 간다','2파도 세대 조심해라','0@이재용 먹는 배 아니다. 깎지 마라'],
+ ['3나 요즘 눈이 침침함','1안과 가라','3@이재용 안과 옆에 떡집 있다고 따라오지 마'],
+ ['1주식 물렸다','0얼마나','1반토막','1@이재용 토막 났다고 고등어 아니다'],
+ ['2회사에서 잘렸다','3헐','2@이재용 김밥처럼 잘린 거 아니다. 꼬다리 달라고 하지 마'],
+ ['0새로 산 컴퓨터 램 32기가임','1오 빠르겠네','0@이재용 램 양고기 아니다. 쯔란 집어넣어'],
+ ['3여친이랑 깨졌다','2힘내라','3@이재용 깨졌다고 참깨 아니고 계란도 아니다','1방금 프라이팬 꺼내는 소리 들림'],
+ ['1축구 보냐? 지금 골 들어감','0와 미쳤다','1@이재용 사골 아니다'],
+ ['2나 내일 면접임','0떨지 마라','2@이재용 면 접는 거 아니다. 젓가락 놔라'],
+ ['0다들 발 넓네','3인맥이 힘이지','0@이재용 족발 얘기 아니다'],
+ ['3지금 도로 완전 빙판임','1조심히 와','3@이재용 빙수 아니다. 연유 뿌리지 마'],
+ ['1우리 형 결혼함','2축하한다','1@이재용 뷔페 있다. 근데 넌 식권 1장이다','2하객이 200명인데 재용이 오면 음식은 300명분 시켜야 됨'],
+ ['0야 너 말에 뼈가 있다?','1있지 그럼','0@이재용 뼈해장국 아니다. 밥 말지 마'],
+ ['2집값 거품이래','3빠지겠지','2@이재용 카푸치노 아니다. 입술 닦아'],
+ ['3걔 완전 밥맛이지 않냐','0ㄹㅇ 밥맛','3@이재용 칭찬 아니야. 걔 번호 묻지 마'],
+ ['1이번 시험 죽 쒔다','2나도','1@이재용 그릇 들고 오지 마라. 진짜 죽 아니다'],
+ ['0너네 사이 진짜 끈적하다','3뭐래','0@이재용 엿 아니다'],
+ ['2파리 여행 가고 싶다','1에펠탑 ㄷㄷ','2@이재용 니 머리 위에 있는 파리 말고','3걔네는 이미 거기 살잖아'],
+ ['3나 요새 살 빠졌지?','0ㅇㅇ 홀쭉해짐','3@이재용 내 살 니가 가져갔냐','1분실물 센터 = 재용이 배'],
+ ['1게임 서버 터졌네','2또?','1@이재용 니가 앉았냐?'],
+ ['0지진 났다는데 느꼈냐','3우리 집은 안 흔들림','0@이재용 앉을 땐 앉는다고 말 좀 해라'],
+ ['2오늘 일식 있대 하늘 봐','1오 초밥?','2아니 해 가리는 거','2@이재용 해 앞에서 비켜라. 너 때문에 어둡다'],
+ ['3단체티 맞추자 사이즈 불러','0L','1M','2L','3@이재용 너는 텐트로 주문한다','0방수 되는 걸로'],
+ ['1우리 엘베 정원 15명이래','0넉넉하네','1@이재용 + 1명'],
+ ['0나 소식한다 요즘','1건강 챙기네','0@이재용 소식이라고 좋은 소식 아니다. 적게 먹는 거다','2걔 사전에 없는 단어임'],
+ ['2우리 동네 싱크홀 생겼다','3헐 왜','2@이재용 어제 줄넘기했냐?'],
+ ['3마피아 게임 하자','1콜','3범인은 냉장고 근처에 있었습니다','0재용이네','1재용이네','2재용이네','3@이재용 아직 시작도 안 했는데 너 죽었다'],
+ ['1누가 내 생일 케이크 먹었냐','0나 아님','2나 아님','1@이재용 입가에 초 붙어 있다'],
+ ['0여기 분위기 왜 이렇게 싸하냐','3몰라 갑자기','0@이재용 니가 뭐 잘못했지','3일단 사과해라','1과일 말고'],
+ ['2야 조용히 좀 해봐','3아무도 말 안 했는데','2@이재용 너 숨소리']];
+/* 재용이 답장: [말, 친구 반응, 자존감 변화, 돈] */
 const REPLY=[
- ['왜 아무것도 안 했는데 나한테만 지랄들이냐','ㅋㅋㅋㅋ 등장했다','-4'],['나 방금 들어왔는데 왜 이미 욕먹고 있음','들어올 때 문짝 부쉈잖아','-3'],['아니 니들 대화에 왜 내가 결론이냐','기승전뚱재는 과학임','-4'],
+ ['왜 아무것도 안 했는데 나한테만 지랄들이냐','ㅋㅋㅋㅋ 등장했다','-4'],['나 방금 들어왔는데 왜 이미 욕먹고 있음','들어올 때 문짝 부쉈잖아','-3'],['아니 니들 대화에 왜 내가 결론이냐','기승전재용은 과학임','-4'],
  ['(읽씹)','1 사라졌는데? 먹었냐?','-2'],['치킨 사주면 용서함','ㅋㅋ 콜. 기프티콘 보냄','+8',20],['침 흘린 거 아님. 눈물이 입으로 나온 거임','그게 더 비참해','-5'],['야 나도 상처받음. 나도 사람임','사람들임. 복수형임','-6'],
- ['ㅋㅋ 그래 나 돼지다. 근데 돼지가 너보다 비쌈','...시세 찾아봤는데 진짜네','+9'],['나 나간다 이 방','(뚱재님이 나갔습니다) (뚱재님이 배고파서 들어왔습니다)','-1'],['그 드립 3년 전에도 했잖아. 뇌도 다이어트했냐?','와 오늘 뚱재 폼 미쳤다','+10'],
+ ['ㅋㅋ 그래 나 돼지다. 근데 돼지가 너보다 비쌈','...시세 찾아봤는데 진짜네','+9'],['나 나간다 이 방','(재용님이 나갔습니다) (재용님이 배고파서 들어왔습니다)','-1'],['그 드립 3년 전에도 했잖아. 뇌도 다이어트했냐?','와 오늘 재용이 폼 미쳤다','+10'],
  ['맞는 말인데 기분 나쁘네','맞는 말이라 그래','-3'],['엄마한테 이른다','어머님이 이 방 방장이신데','-6'],['니네 결혼식 가서 뷔페 초토화함','야 미안하다 진짜 미안하다','+11'],['나 놀릴 시간에 밥이나 사라','계좌 불러. 5원 보냄','+2',5],
  ['운동 중이라 답장 못 함','숟가락질 말하는 거지?','-4'],['난 니들이 내 친구인 게 제일 웃김','...그건 우리도 그래 ㅋㅋ 이따 국밥 먹을래?','+12',10]];
 
@@ -386,7 +386,7 @@ const FOOD3D={
  dumb:()=>mk(null,null,{},[mk('cyl','#c9ccd6',{r:[0,0,PI/2],s:[.07,.7,.07]}),...[-.35,.35].map(x=>mk('cyl','#3d3f4d',{p:[x,0,0],r:[0,0,PI/2],s:[.27,.22,.27],gl:.4}))])};
 
 
-/* ───────── 뚱재: 수식으로 빚은 몸 ───────── */
+/* ───────── 재용이: 수식으로 빚은 몸 ───────── */
 const P={},SW=.12,two=f=>[-1,1].map(f),sq=Math.sqrt,mn=Math.min,mx=Math.max,sin=Math.sin,cos=Math.cos,exp=Math.exp;
 const ell=(cx,cy,cz,a,b,c)=>(x,y,z)=>{x-=cx;y-=cy;z-=cz;const k=sq(x*x/a/a+y*y/b/b+z*z/c/c),l=sq(x*x/a/a/a/a+y*y/b/b/b/b+z*z/c/c/c/c);return l<1e-6?-mn(a,b,c):k*(k-1)/l};
 const rod=(A,B,r0,r1)=>{const d=[B[0]-A[0],B[1]-A[1],B[2]-A[2]],q=d[0]*d[0]+d[1]*d[1]+d[2]*d[2]||1e-6;return(x,y,z)=>{x-=A[0];y-=A[1];z-=A[2];const t=mx(0,mn(1,(x*d[0]+y*d[1]+z*d[2])/q));x-=d[0]*t;y-=d[1]*t;z-=d[2]*t;return sq(x*x+y*y+z*z)-r0-(r1-r0)*t}};
@@ -554,15 +554,15 @@ const camo=(o,a,b,c)=>{for(let i=0;i<90;i++)o.dot(sr(-1.5,1.5),sr(0,4),sr(.06,.1
 const PT={ /* 윗옷 무늬 */
  jersey:o=>o.poly('#474926',[-1.6,2.72],[-.75,2.95],[0,2.62],[.75,2.95],[1.6,2.72],[1.6,1.5],[-1.6,1.5]).line('#a9a37c',.035,[-1.6,2.74],[-.75,2.97],[0,2.64],[.75,2.97],[1.6,2.74]).rib(1.9,2.1,'#23221e').zip().rect(.36,2.98,.26,.08,'#8c8a4c').line('#3b3a26',.012,[.4,3.02],[.58,3.02]).dirt(16,.42).line('#0d0c0a',.02,[-.5,2.3],[-.36,2.24],[-.42,2.16]).rect(-.62,2.38,.2,.13,'#5a4a34').line('#c9b98f',.012,[-.62,2.38],[-.42,2.38],[-.42,2.51],[-.62,2.51],[-.62,2.38]),
  zip:o=>o.rib(1.9,2.1,'#1b1b20').zip().dirt(5,.3),
- tank:o=>o.dirt(11,.42).text('뚱재',0,2.42,.52,'#2e2622',-.05,'"HY엽서M","Gungsuh","Malgun Gothic",cursive'),
+ tank:o=>o.dirt(11,.42).text('재용',0,2.42,.52,'#2e2622',-.05,'"HY엽서M","Gungsuh","Malgun Gothic",cursive'),
  flower:o=>o.rib(1.9,2.1,'#4b4c5a').zip().dirt(4,.2),chef:o=>{for(const a of[-.22,.22])for(const b of[2.2,2.55,2.9,3.2])o.dot(a,b,.04,'#26282d');o.line('#b9b4a6',.015,[.36,1.9],[.36,3.4]).dirt(9,.35)},
  suit:o=>o.poly('#e9e7e0',[-.34,3.7],[.34,3.7],[0,2.45]).poly('#8d1f1b',[-.07,3.5],[.07,3.5],[.05,3.36],[.11,2.7],[0,2.52],[-.11,2.7],[-.05,3.36]).poly('#1d2740',[-.36,3.7],[-.62,3.1],[-.3,2.95],[0,2.42],[-.1,2.42]).poly('#1d2740',[.36,3.7],[.62,3.1],[.3,2.95],[0,2.42],[.1,2.42]).line('#0c1120',.015,[0,1.9],[0,2.42]).dot(0,2.25,.035,'#0c1120').rect(.4,2.95,.2,.03,'#0c1120').dirt(4,.3),
  dino:o=>{o.dot(0,2.3,.68,'#a9ad72',1.15);for(let i=0;i<7;i++)o.line('#7f8550',.02,[-.6,1.75+i*.17],[.6,1.75+i*.17]);o.dirt(6,.35)},chick:o=>{for(let i=0;i<130;i++)o.line(pick(['#b98a1c','#e5bd4a']),.02,[(i%13-6)*.2,1.8+(i/13|0)*.18],[(i%13-6)*.2+.05,1.72+(i/13|0)*.18]);o.dirt(7,.35)},
  king:o=>{o.line('#c79a32',.12,[0,1.8],[0,3.6]);for(let i=0;i<6;i++)o.dot(0,2+i*.25,.04,'#efe6cc');o.dirt(3,.25)},
  vest:o=>{o.poly('#c94f16',[-.95,3.6],[-.32,3.6],[-.05,2.9],[-.05,1.9],[-1.4,1.9],[-1.4,3]).poly('#c94f16',[.95,3.6],[.32,3.6],[.05,2.9],[.05,1.9],[1.4,1.9],[1.4,3]);for(const y of[2.25,2.65])o.rect(-1.5,y,3,.1,'#c9d44c').rect(-1.5,y+.03,3,.04,'#e8eadb');for(const a of[-.55,.45])o.rect(a,2.2,.1,1.5,'#c9d44c');o.dirt(16,.5)},
  rider:o=>o.rect(-1.5,2.75,3,.3,'#1f1f1f').text('배고픈민족',0,2.81,.2,'#e8e8e8').zip('#c0c4c8').dirt(6,.35),
- conv:o=>{o.poly('#274a8a',[-1.4,3.6],[-.3,3.6],[-.04,2.8],[-.04,1.8],[-1.4,1.8]).poly('#274a8a',[1.4,3.6],[.3,3.6],[.04,2.8],[.04,1.8],[1.4,1.8]).rect(.35,2.95,.36,.16,'#efefe6').text('알바 뚱재',.53,3,.075,'#222');o.dirt(6,.3)},
- army:o=>{camo(o,'#4c5232','#2d3020','#7a6b48');o.line('#23251a',.03,[0,1.8],[0,3.6]).rect(.3,3,.35,.08,'#1f2117').text('뚱재',.475,3.015,.07,'#b5b08c');o.dirt(6,.35)},
+ conv:o=>{o.poly('#274a8a',[-1.4,3.6],[-.3,3.6],[-.04,2.8],[-.04,1.8],[-1.4,1.8]).poly('#274a8a',[1.4,3.6],[.3,3.6],[.04,2.8],[.04,1.8],[1.4,1.8]).rect(.35,2.95,.36,.16,'#efefe6').text('알바 재용',.53,3,.075,'#222');o.dirt(6,.3)},
+ army:o=>{camo(o,'#4c5232','#2d3020','#7a6b48');o.line('#23251a',.03,[0,1.8],[0,3.6]).rect(.3,3,.35,.08,'#1f2117').text('이재용',.475,3.015,.07,'#b5b08c');o.dirt(6,.35)},
  santa:o=>o.rect(-.12,1.8,.24,1.9,'#e4dfd2').rect(-1.5,2.12,3,.16,'#1b1614').rect(-.16,2.08,.32,.24,'#c09a3a').dirt(8,.35),judo:o=>o.poly('#c9c4b4',[-.4,3.7],[.4,3.7],[.08,2.2],[-.2,2.2]).line('#a39d8a',.03,[-.42,3.7],[.12,2.2]).line('#a39d8a',.03,[.42,3.7],[-.1,2.2]).rect(-1.5,2.05,3,.13,'#1a1a1a').dirt(8,.35),
  hanbok:o=>o.poly('#efece2',[-.32,3.7],[.32,3.7],[.02,2.95],[-.1,2.95]).line('#e8e4d6',.08,[-.36,3.7],[.02,2.95]).line('#e8e4d6',.08,[.36,3.7],[-.06,2.95]).line('#2c3a5a',.05,[-.05,2.95],[-.1,2.1]).line('#2c3a5a',.05,[-.02,2.95],[.12,2.25]).dirt(6,.25),
  wizard:o=>{for(let i=0;i<16;i++)o.text(pick(['★','☾','✦']),sr(-1.2,1.2),sr(.4,3.3),sr(.12,.24),'#b89a3e');o.rect(-1.6,2,3.2,.1,'#6d4a22').dirt(5,.3)},ninja:o=>o.line('#33343a',.05,[-.4,3.7],[.2,2.1]).line('#33343a',.05,[.4,3.7],[-.2,2.1]).rect(-1.5,2.02,3,.13,'#6d1a1a').dirt(3,.2),
@@ -572,7 +572,7 @@ const PT={ /* 윗옷 무늬 */
  viking:o=>{for(let i=0;i<260;i++){const a=sr(-1.4,1.4),b=sr(2.9,3.7);o.line(pick(['#5b452c','#7a6040','#3f2e1c']),.03,[a,b],[a+sr(-.06,.06),b-.16])}o.rect(-1.5,2.05,3,.14,'#2c1d10').dot(0,2.12,.13,'#a8873a').dirt(6,.4)},
  plain:o=>o.dirt(8,.35),office:o=>o.line('#c3c3bb',.02,[0,1.8],[0,3.5]).rect(.35,2.9,.26,.02,'#b9b9b0').dot(-.35,2.6,.14,'rgba(140,60,20,.55)',1.6).dot(-.3,2.35,.07,'rgba(140,60,20,.5)').dirt(5,.3),
  rapper:o=>o.text('SWAG',0,2.45,.5,'#d8d8d0').text('(배고픔)',0,2.22,.16,'#d8d8d0').dirt(4,.3),hawaii:o=>{for(let i=0;i<46;i++){const a=sr(-1.3,1.3),b=sr(1.7,3.6),c=pick(['#d9772b','#d8c13a','#d4d4c4']);for(let j=0;j<5;j++)o.dot(a+cos(j*1.26)*.055,b+sin(j*1.26)*.055,.042,c);o.dot(a,b,.025,'#6b2a1a')}o.dirt(4,.25)},
- soccer:o=>o.text('10',0,2.35,.72,'#e8e4da').text('뚱재두',0,3.05,.2,'#e8e4da').rect(-1.5,1.75,3,.07,'#e8e4da').dirt(7,.35),prison:o=>{for(let i=0;i<13;i++)o.rect(-1.6,1.6+i*.19,3.2,.095,'#26262a');o.rect(.3,2.93,.42,.15,'#d8d4c4').text('푸딩-18',.51,2.97,.1,'#222').dirt(8,.35)},
+ soccer:o=>o.text('10',0,2.35,.72,'#e8e4da').text('재용두',0,3.05,.2,'#e8e4da').rect(-1.5,1.75,3,.07,'#e8e4da').dirt(7,.35),prison:o=>{for(let i=0;i<13;i++)o.rect(-1.6,1.6+i*.19,3.2,.095,'#26262a');o.rect(.3,2.93,.42,.15,'#d8d4c4').text('푸딩-18',.51,2.97,.1,'#222').dirt(8,.35)},
  hospital:o=>{for(let i=-9;i<10;i++)o.rect(i*.16,1.6,.035,2.4,'#7fa2b5');o.text('서울배고파병원',.0,2.95,.13,'#3f6a80').dirt(5,.3)},shark:o=>{o.dot(0,2.2,.7,'#c5cacc',1.25).dirt(6,.3)},angel:o=>o.line('#b89a3e',.06,[-.4,3.7],[0,3.1],[.4,3.7]).rect(-1.6,2,3.2,.07,'#b89a3e').dirt(7,.35),
  devil:o=>o.poly('#1c0a0a',[-.4,3.7],[.4,3.7],[0,2.4]).rect(-1.6,2.02,3.2,.12,'#120808').dirt(4,.3),knight:o=>{for(let j=0;j<12;j++)for(let i=-9;i<10;i++)o.dot(i*.16+(j%2)*.08,1.7+j*.17,.07,j%2?'#7a7f84':'#8f949a');o.rect(-1.5,2.02,3,.12,'#3b2a18').dirt(5,.35)},
  bee:o=>{for(let i=0;i<5;i++)o.rect(-1.6,1.65+i*.42,3.2,.2,'#1c1a16');o.dirt(4,.3)},rain:o=>o.line('#8f7a1c',.02,[0,1.8],[0,3.6]).rect(-.75,2.1,.4,.03,'#8f7a1c').rect(.35,2.1,.4,.03,'#8f7a1c').dirt(10,.35),doctor:o=>o.poly('#6f9aa8',[-.3,3.7],[.3,3.7],[0,2.7]).line('#b9b7ae',.02,[0,1.6],[0,2.7]).rect(.36,2.85,.24,.03,'#a9a79e').line('#22262a',.035,[-.32,3.6],[-.3,3.05],[0,2.8],[.26,3],[.32,3.6]).dot(0,2.76,.07,'#9aa1a6').dirt(5,.3),
@@ -676,13 +676,13 @@ const CLOTHES=[
 ].map(([id,i,n,c,d,kind,top,arm,pt,leg,low,lt,shoe,hat,body,s])=>({id,i,n,c,d,kind,top,arm,pt,leg,low,lt,shoe,hat:hat?hat.split(' '):[],body:body?body.split(' '):[],s}));
 /* 스킨: 살과 머리카락 재질을 바꿈 */
 const SKINS=[
- {id:'base',i:'🧑',n:'순정 뚱재',c:0,d:'업데이트 안 됨',skin:'#e3aa86',hair:'#1d1a19',s:'이게 원본임. 환불 불가.'},{id:'tan',i:'🌞',n:'노가다 탄 피부',c:60,d:'반팔 자국 있음',skin:'#9c6440',hair:'#17130f',s:'태닝 아님. 산재임.'},
+ {id:'base',i:'🧑',n:'순정 재용',c:0,d:'업데이트 안 됨',skin:'#e3aa86',hair:'#1d1a19',s:'이게 원본임. 환불 불가.'},{id:'tan',i:'🌞',n:'노가다 탄 피부',c:60,d:'반팔 자국 있음',skin:'#9c6440',hair:'#17130f',s:'태닝 아님. 산재임.'},
  {id:'blond',i:'💇',n:'탈색 실패',c:80,d:'미용실 폐업함',skin:'#e3aa86',hair:'#b99a4a',s:'애쉬 해달랬는데 노른자 됨'},{id:'bald',i:'🥚',n:'탈모 엔딩',c:90,d:'샴푸값 절약',skin:'#dfa681',hair:'',s:'머리가 빠진 게 아니라 얼굴이 넓어진 거임'},
  {id:'zombie',i:'🧟',n:'야간 3일차 좀비',c:150,d:'뇌 대신 순대',skin:'#7f9468',hair:'#26261c',eye:'#c9c26a',s:'뇌... 뇌... 는 됐고 내장탕 하나요'},{id:'pickle',i:'🥒',n:'오이지',c:120,d:'장아찌가 됨',skin:'#55702c',hair:'#33401c',gl:.5,s:'3개월 숙성됨. 물에 밥 말아라.'},
- {id:'kimchi',i:'🌶️',n:'묵은지',c:140,d:'냄새남',skin:'#a33a1e',hair:'#7d8a3a',gl:.4,s:'묵을수록 깊은 맛 남. 인생은 안 그럼.'},{id:'fried',i:'🍗',n:'튀겨진 뚱재',c:220,d:'겉바속촉',skin:'#a8621f',hair:'#7d4412',d2:.8,s:'180도에서 두 번 튀김. 본인이 자원함.'},
- {id:'stone',i:'🗿',n:'돌하르방',c:200,d:'표정 관리됨',skin:'#6f6f6a',hair:'#55554f',all:'#6a6a65',d2:.5,s:'제주도에서 3일 서 있었더니 관광객이 코 만짐'},{id:'gold',i:'🏆',n:'순금 뚱재',c:900,d:'금은방 출입 금지',skin:'#c79a30',hair:'#a87c1c',all:'#c0922a',gl:1,s:'98kg 순금이면 얼마임? 나 팔아서 치킨 사자.'},
- {id:'chrome',i:'🤖',n:'크롬 뚱재',c:600,d:'업데이트 확인 중',skin:'#9ba3a9',hair:'#5d646a',all:'#8c949a',gl:1,s:'메모리 존나 먹음. 밥도 존나 먹음.'},{id:'ghost',i:'👻',n:'존재감 0',c:350,d:'단톡방에서도 이럼',skin:'#b9cbd6',hair:'#8fa3b0',all:'#a5bac6',a:.55,s:'말했는데 아무도 못 들음. 평소랑 똑같음.'},
- {id:'alien',i:'👽',n:'외계인',c:400,d:'고향에서도 뚱뚱함',skin:'#6d8a94',hair:'',eye:'#050505',gl:.5,s:'지구 정복하러 왔다가 국밥 먹고 눌러앉음'},{id:'shadow',i:'🕶️',n:'흑화 뚱재',c:500,d:'중2병 재발',skin:'#1c1c22',hair:'#0c0c0e',all:'#141418',eye:'#a51414',gl:.3,s:'크큭... 왼팔의 치킨무가 날뛴다...'},
+ {id:'kimchi',i:'🌶️',n:'묵은지',c:140,d:'냄새남',skin:'#a33a1e',hair:'#7d8a3a',gl:.4,s:'묵을수록 깊은 맛 남. 인생은 안 그럼.'},{id:'fried',i:'🍗',n:'튀겨진 재용',c:220,d:'겉바속촉',skin:'#a8621f',hair:'#7d4412',d2:.8,s:'180도에서 두 번 튀김. 본인이 자원함.'},
+ {id:'stone',i:'🗿',n:'돌하르방',c:200,d:'표정 관리됨',skin:'#6f6f6a',hair:'#55554f',all:'#6a6a65',d2:.5,s:'제주도에서 3일 서 있었더니 관광객이 코 만짐'},{id:'gold',i:'🏆',n:'순금 재용',c:900,d:'금은방 출입 금지',skin:'#c79a30',hair:'#a87c1c',all:'#c0922a',gl:1,s:'98kg 순금이면 얼마임? 나 팔아서 치킨 사자.'},
+ {id:'chrome',i:'🤖',n:'크롬 재용',c:600,d:'업데이트 확인 중',skin:'#9ba3a9',hair:'#5d646a',all:'#8c949a',gl:1,s:'메모리 존나 먹음. 밥도 존나 먹음.'},{id:'ghost',i:'👻',n:'존재감 0',c:350,d:'단톡방에서도 이럼',skin:'#b9cbd6',hair:'#8fa3b0',all:'#a5bac6',a:.55,s:'말했는데 아무도 못 들음. 평소랑 똑같음.'},
+ {id:'alien',i:'👽',n:'외계인',c:400,d:'고향에서도 뚱뚱함',skin:'#6d8a94',hair:'',eye:'#050505',gl:.5,s:'지구 정복하러 왔다가 국밥 먹고 눌러앉음'},{id:'shadow',i:'🕶️',n:'흑화 재용',c:500,d:'중2병 재발',skin:'#1c1c22',hair:'#0c0c0e',all:'#141418',eye:'#a51414',gl:.3,s:'크큭... 왼팔의 치킨무가 날뛴다...'},
  {id:'lava',i:'🌋',n:'불닭 10봉지',c:450,d:'화장실 예약함',skin:'#a5290f',hair:'#d8731c',eye:'#e0b03a',gl:.6,s:'맵찔이 아님. 눈물은 땀임. 땀은 눈물임.'},{id:'tofu',i:'🧊',n:'순두부',c:130,d:'만지면 부서짐',skin:'#d9d5c8',hair:'#c2bda9',gl:.4,s:'상처받기 쉬움. 간장 주세요.'}];
 /* ───────── 옷 입히기 ───────── */
 const accCache={},acc3=(src,k)=>accCache[k]=accCache[k]||src[k](),skinNow=()=>SKINS.find(s=>s.id===save.skin)||SKINS[0];
@@ -753,7 +753,7 @@ const blocked=a=>(!!act&&!a.free)||S.en<(a.e||0)||(cds[a.k]||0)>clock;
 ACTS.forEach(a=>{const b=a.el=el('button','',null,$(a.box));el('span','',a.i,b);a.lb=el('b','',a.n,b);b.onclick=()=>{if(!playing()||blocked(a))return;S.en-=a.e||0;if(a.cd)cds[a.k]=clock+a.cd;if(a.k!=='feed')tray(false);beep(330,.08);a.go();hud()}});
 const muteB=el('button','','🔊',$('side'));muteB.id='mute';muteB.setAttribute('aria-label','소리 켜기/끄기');
 addEventListener('keydown',e=>{if(e.repeat)return;if(mode==='job'&&e.code==='Space'){e.preventDefault();jobHit()}else if(mode==='fight'){const f={KeyA:hitBoss,Space:hitBoss,KeyS:guard,KeyD:special,KeyF:snack}[e.code];if(f){e.preventDefault();f()}}else if(playing()){const n=+e.key;if(n>=1&&n<=6)feed(FOODS[n-1])}else if(e.key==='Escape'&&mode==='panel')closePanel()});
-const STAGES=[[0,'초라한 뚱재'],[106,'방구석 폭식 뚱재'],[118,'배달앱 VVIP 뚱재'],[132,'뷔페 블랙리스트 뚱재'],[150,'중력 보유 뚱재'],[172,'인간 냉장고 뚱재'],[200,'지하세계 먹짱 뚱재'],[250,'움직이는 지각판 뚱재'],[320,'제2의 달 뚱재'],[450,'태양계 신입 뚱재']];
+const STAGES=[[0,'초라한 재용'],[106,'방구석 폭식 재용'],[118,'배달앱 VVIP 재용'],[132,'뷔페 블랙리스트 재용'],[150,'중력 보유 재용'],[172,'인간 냉장고 재용'],[200,'지하세계 먹짱 재용'],[250,'움직이는 지각판 재용'],[320,'제2의 달 재용'],[450,'태양계 신입 재용']];
 const stage=()=>STAGES.reduce((a,s,i)=>S.kg>=s[0]?i:a,0),RT=[0,1,3,5,8,11,15,20,27,40],rankOf=()=>RT.reduce((a,v,i)=>S.mis>=v?i:a,0);
 function hud(){limit();const st=stage(),a=STAGES[st][0]||98,b=(STAGES[st+1]||[999])[0],n=v=>Math.round(v);
  $('lv').textContent=`LV.${st+1} ${STAGES[st][1]}`;$('xp').firstChild.style.width=clamp((S.kg-a)/(b-a)*100)+'%';
@@ -775,7 +775,7 @@ function hug(){say(pick(T.hug));S.mood+=17;act={k:'hug',t:2.2}}
 function wash(){const h=Math.round(S.hyg);say(pick(T.wash));act={k:'wash',t:3.6,end(){S.hyg=rnd(28,42);S.mood-=6;say(`위생: ${h}% → ${Math.round(S.hyg)}%\n${pick(T.washEnd)}`)}};beep(900,.5,'sine',300)}
 
 /* ───────── 오른쪽 창: 알바, 디엠, 보스, 무기, 옷장 ───────── */
-let tab='옷',dmRun=0;const PT3={jobs:'알바·노가다',dm:'뚱재 없는 방 (뚱재 있음)',boss:'보스전',weps:'무기점',shop:'옷장'};
+let tab='옷',dmRun=0;const PT3={jobs:'알바·노가다',dm:'재용이 없는 방 (재용이 있음)',boss:'보스전',weps:'무기점',shop:'옷장'};
 function panel(k){mode='panel';pk=k;ui('panel '+k);$('panel').hidden=false;$('bubble').hidden=true;yaw=0;draw()}
 function closePanel(){dmRun++;$('panel').hidden=true;mode='play';ui('');dress(save.wear);hud();keep()}
 $('pX').onclick=closePanel;
@@ -794,11 +794,11 @@ function drawBoss(p){el('p','tip',`내 체력 ${maxHP()} (몸무게가 곧 체�
 
 /* ───────── 디엠방 ───────── */
 function drawDM(p){const log=el('div','log',null,p),bar=el('div','ans',null,p),run=++dmRun,ok=()=>run===dmRun&&pk==='dm'&&mode==='panel';
- const line=(who,t)=>{const me=who==='J',r=el('div','msg'+(me?' me':''),null,log);if(!me){const a=el('i','',PALS[who][0][0],r);a.style.background=PALS[who][1]}const w=el('div','',null,r);if(!me)el('small','',PALS[who][0],w);const s=el('p','',null,w);t.split(/(@뚱재)/).forEach(q=>el(q==='@뚱재'?'mark':'span','',q,s));log.scrollTop=1e5;if(t.includes('@뚱재')){beep(880,.12,'triangle',1200);r.classList.add('tag');shake=.3}else beep(me?300:520,.05,'triangle')};
+ const line=(who,t)=>{const me=who==='J',r=el('div','msg'+(me?' me':''),null,log);if(!me){const a=el('i','',PALS[who][0][0],r);a.style.background=PALS[who][1]}const w=el('div','',null,r);if(!me)el('small','',PALS[who][0],w);const s=el('p','',null,w);t.split(/(@이재용)/).forEach(q=>el(q==='@이재용'?'mark':'span','',q,s));log.scrollTop=1e5;if(t.includes('@이재용')){beep(880,.12,'triangle',1200);r.classList.add('tag');shake=.3}else beep(me?300:520,.05,'triangle')};
  const info=t=>{el('div','inf',t,log);log.scrollTop=1e5};
  const go=()=>{bar.textContent='';if(!S.dmN){info('지금은 조용함. 근데 곧 또 태그될 예정');el('button','','나가기 (다시 초대됨)',bar).onclick=closePanel;return}
   S.dmN--;let c=DMS.map((_,i)=>i).filter(i=>!S.seen.includes(i));if(!c.length){S.seen=[];c=DMS.map((_,i)=>i)}const id=c[Math.random()*c.length|0];S.seen.push(id);keep();const Q=DMS[id];face='ok';
-  const next=i=>{if(!ok())return;if(i<Q.length){line(+Q[i][0],Q[i].slice(1));if(Q[i].includes('@뚱재'))face='mad';return setTimeout(next,Math.min(1900,750+Q[i].length*32),i+1)}
+  const next=i=>{if(!ok())return;if(i<Q.length){line(+Q[i][0],Q[i].slice(1));if(Q[i].includes('@이재용'))face='mad';return setTimeout(next,Math.min(1900,750+Q[i].length*32),i+1)}
    const pool=[...REPLY].sort(()=>Math.random()-.5).slice(0,3);if(!pool.includes(REPLY[0])&&Math.random()<.35)pool[0]=REPLY[0];
    pool.forEach(([t,r,m,g])=>el('button','',t,bar).onclick=()=>{bar.textContent='';line('J',t);const v=+m;face=v>0?'happy':'cry';setTimeout(()=>{if(!ok())return;line(+Q[Q.length-1][0],r);S.mood+=v;if(g)S.money+=g;limit();keep();setTimeout(()=>{if(!ok())return;info(`자존감 ${m}${g?` · 골드 +${g}원`:''}`);if(v<0)jv+=2;el('button','','다음 대화',bar).onclick=go;el('button','','나가기 (다시 초대됨)',bar).onclick=closePanel},500)},900)})};next(0)};go()}
 function tagged(){if(S.dmN>=5)return;S.dmN++;const t=$('toast');t.textContent=`💬 ${pick(PALS)[0]}님이 회원님을 언급했습니다`;t.hidden=false;beep(880,.12,'triangle',1200);clearTimeout(tagged.t);tagged.t=setTimeout(()=>t.hidden=true,4200);if(!act)say(pick(T.why),false,4.5);hud()}
@@ -821,12 +821,12 @@ let swing=0,wNode=null;const wep=()=>WEAPONS.find(w=>w.id===save.wep)||WEAPONS[0
 function arm(){wNode=WP[wep().id]();P.weapon.kids=[wNode]}
 function startFight(i){const b=BOSSES[i];$('panel').hidden=true;mode='fight';ui('full fight');arm();stage3.kids=[B3[b.id]()];B={b,i,hp:b.hp,me:maxHP(),max:maxHP(),g:0,t:b.sp+1.4,cd:0,gd:0,gc:0,hurt:0,lunge:0,done:0};$('fight').hidden=false;$('fEnd').hidden=true;$('fBtns').hidden=false;$('bN').textContent=b.n;fsay(b.in);beep(70,1.2,'sawtooth',38);shake=1;fhud()}
 const fsay=t=>{$('fMsg').textContent=t};
-function fhud(){$('bH').style.width=clamp(B.hp/B.b.hp*100)+'%';$('mH').style.width=clamp(B.me/B.max*100)+'%';$('mN').textContent=`뚱재 ${Math.max(0,Math.round(B.me))}/${B.max}`;$('fSp').disabled=B.g<100;$('fSp').textContent=B.g<100?`뱃살 프레스 ${Math.round(B.g)}%`:'뱃살 프레스!!';$('fSn').textContent='한 입 (10원)';$('fSn').disabled=S.money<10}
+function fhud(){$('bH').style.width=clamp(B.hp/B.b.hp*100)+'%';$('mH').style.width=clamp(B.me/B.max*100)+'%';$('mN').textContent=`재용 ${Math.max(0,Math.round(B.me))}/${B.max}`;$('fSp').disabled=B.g<100;$('fSp').textContent=B.g<100?`뱃살 프레스 ${Math.round(B.g)}%`:'뱃살 프레스!!';$('fSn').textContent='한 입 (10원)';$('fSn').disabled=S.money<10}
 const fopen=()=>mode==='fight'&&B&&!B.done;
 function hurtBoss(d,t){B.hp-=d;B.hurt=.25;pop(t||'-'+Math.round(d),rnd(60,78),rnd(26,50),t?'crit':'');crumbs(6,'#b5894a',[2.1,3,.9],1.2);if(B.hp<=0)endFight(true);fhud()}
 function hitBoss(){if(!fopen()||B.cd>0)return;B.cd=.38;swing=.34;const w=wep(),c=Math.random()<(w.id==='leek'?.25:.12),d=(w.a*rnd(.85,1.15)+(S.kg-98)*.05)*(has('judo')?1.1:1)*(c?2.2:1);B.g=Math.min(100,B.g+(c?14:7));beep(c?140:210,.12,'square',70);setTimeout(()=>{if(fopen())hurtBoss(d,c?`${pick(CRIT)} -${Math.round(d)}`:'')},130)}
 function guard(){if(!fopen()||B.gc>0)return;B.gd=.55;B.gc=1.05;jv+=9;beep(150,.18,'sine',260)}
-function special(){if(!fopen()||B.g<100)return;B.g=0;B.lunge=.9;shake=1.6;beep(60,.8,'sawtooth',30);fsay('뚱재: "이게 98kg의 무게다!!!!!" (98kg 아님)');setTimeout(()=>{if(fopen()){hurtBoss(wep().a*7+S.kg*.25,'뱃살 프레스!!!');jv+=14;shake=2}},420)}
+function special(){if(!fopen()||B.g<100)return;B.g=0;B.lunge=.9;shake=1.6;beep(60,.8,'sawtooth',30);fsay('재용: "이게 98kg의 무게다!!!!!" (98kg 아님)');setTimeout(()=>{if(fopen()){hurtBoss(wep().a*7+S.kg*.25,'뱃살 프레스!!!');jv+=14;shake=2}},420)}
 function snack(){if(!fopen()||S.money<10)return;S.money-=10;B.me=Math.min(B.max,B.me+B.max*.22);S.kg+=.3;pop('냠 +회복',18,40);beep(420,.1,'triangle',700);fhud()}
 function fightTick(dt){B.cd-=dt;B.gd-=dt;B.gc-=dt;B.hurt=Math.max(0,B.hurt-dt);B.lunge=Math.max(0,B.lunge-dt);if(B.done)return;const was=B.t;B.t-=dt;
  if(was>.8&&B.t<=.8){$('fWarn').hidden=false;fsay(`${B.b.n}: "${pick(B.b.t)}"`);beep(700,.2,'square',500)}
